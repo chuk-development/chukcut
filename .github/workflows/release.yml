@@ -126,7 +126,7 @@ jobs:
           sudo apt-get install --no-install-recommends -y $(grep -v '^#' .github/apt-packages.txt) \
             dpkg-dev zsync xvfb xauth mesa-vulkan-drivers
 
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: stable
 
@@ -244,7 +244,7 @@ jobs:
           brew install ffmpeg dylibbundler nasm pkgconf shaderc
           echo "SHADERC_LIB_DIR=$(brew --prefix shaderc)/lib" >>"$GITHUB_ENV"
 
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: stable
 
@@ -340,7 +340,7 @@ jobs:
           # bindgen (ffmpeg-sys-next, whisper-rs-sys) loads libclang from the image's LLVM.
           "LIBCLANG_PATH=C:\Program Files\LLVM\bin" | Out-File -Append -Encoding utf8 $env:GITHUB_ENV
 
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: stable
 
